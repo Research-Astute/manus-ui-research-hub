@@ -8,8 +8,8 @@ The hub will pin exactly two user-owned repositories by commit SHA:
 
 | Path | Repository role | Owning organization |
 |---|---|---|
-| `research/manus-public-ui-research` | Source inventories, static assessments, and synthetic research fixtures | `Research-Astute` |
-| `development/manus-ui-adapter-lab` | Deterministic local adapter helpers and tests | `Research-Astute` |
+| `research/manus-public-ui-research` | Source inventories, static assessments, and synthetic research fixtures | `AsAstraNeoNexus` |
+| `development/manus-ui-adapter-lab` | Deterministic local adapter helpers and tests | `AsAstraNeoNexus` |
 
 Submodules are references, not runtime dependencies. Every pin advance requires a pull request, source revision evidence, license/provenance review, and deterministic integrity validation.
 
