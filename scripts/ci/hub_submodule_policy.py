@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 EXPECTED = {
-    "research/manus-public-ui-research": "https://github.com/Research-Astute/manus-public-ui-research.git",
+    "research/manus-public-ui-research": "https://github.com/AsAstraNeoNexus/manus-public-ui-research.git",
     "development/manus-ui-adapter-lab": "https://github.com/Research-Astute/manus-ui-adapter-lab.git",
 }
 
